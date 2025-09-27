@@ -1,6 +1,3 @@
-/**
- * Adapter: converts LegacyHome (string data) into House (modern object).
- */
 public class LegacyHomeAdapter implements HouseProvider {
     private final LegacyHome legacyHome;
 
