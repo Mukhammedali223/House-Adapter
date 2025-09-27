@@ -1,4 +1,4 @@
-# House Adapter — Report
+# House Adapter - Report
 
 ## 1. Project summary
 This project demonstrates the **Adapter** structural pattern. A legacy system provides house data as a single formatted string (`LegacyHome`). `LegacyHomeAdapter` converts that legacy format into the modern `House` object (built via `House.Builder`) so client code can use a stable `HouseProvider` interface without changes.
@@ -20,5 +20,6 @@ This project demonstrates the **Adapter** structural pattern. A legacy system pr
   `type;rooms;garage(true/false);doorMaterial;windowType;roofStyle`  
   e.g. `Brick;3;false;Metal;Double-glazed;Tile`
 - Adapter parses the string, constructs `Door`, `Window`, `Roof`, and uses `House.Builder`.
+
 
 
